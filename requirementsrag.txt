@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+langchain-huggingface
+pypdf
+python-dotenv
+streamlit
+tiktoken
+unstructured

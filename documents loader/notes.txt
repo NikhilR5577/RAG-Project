@@ -1,0 +1,226 @@
+# Introduction to Python Programming
+
+Python is a high-level, interpreted programming language known for its simplicity and readability. It is widely used in web development, data science, machine learning, automation, artificial intelligence, and software development.
+
+## Features of Python
+
+1. Easy to Learn and Use
+2. Cross-Platform Compatibility
+3. Large Standard Library
+4. Open Source
+5. Object-Oriented Programming Support
+6. Dynamic Typing
+7. Extensive Community Support
+
+## Variables and Data Types
+
+Variables are used to store data values.
+
+Example:
+
+name = "Nikhil"
+age = 22
+height = 6.1
+is_student = True
+
+Common Data Types:
+
+* int
+* float
+* str
+* bool
+* list
+* tuple
+* dict
+* set
+
+## Conditional Statements
+
+Conditional statements allow programs to make decisions.
+
+Example:
+
+if age >= 18:
+print("Adult")
+else:
+print("Minor")
+
+Types of Conditions:
+
+* if
+* if-else
+* if-elif-else
+* nested if
+
+## Loops
+
+Loops are used to execute a block of code repeatedly.
+
+### For Loop
+
+for i in range(5):
+print(i)
+
+### While Loop
+
+count = 0
+while count < 5:
+print(count)
+count += 1
+
+## Functions
+
+Functions help organize and reuse code.
+
+Example:
+
+def greet(name):
+return f"Hello, {name}"
+
+Functions can accept parameters and return values.
+
+Benefits:
+
+* Code Reusability
+* Better Organization
+* Easier Maintenance
+
+## Object-Oriented Programming
+
+Python supports Object-Oriented Programming (OOP).
+
+Main Concepts:
+
+### Class
+
+A class is a blueprint for creating objects.
+
+### Object
+
+An instance of a class.
+
+Example:
+
+class Student:
+def **init**(self, name):
+self.name = name
+
+student1 = Student("Nikhil")
+
+### Inheritance
+
+Allows one class to inherit properties from another.
+
+### Polymorphism
+
+Allows methods to behave differently based on context.
+
+### Encapsulation
+
+Restricts direct access to some components of an object.
+
+## Exception Handling
+
+Exceptions are runtime errors that can be handled gracefully.
+
+Example:
+
+try:
+result = 10 / 0
+except ZeroDivisionError:
+print("Cannot divide by zero")
+
+Benefits:
+
+* Prevents program crashes
+* Improves reliability
+* Provides meaningful error messages
+
+## File Handling
+
+Python can read and write files.
+
+Writing to a file:
+
+with open("sample.txt", "w") as file:
+file.write("Hello World")
+
+Reading a file:
+
+with open("sample.txt", "r") as file:
+data = file.read()
+
+## Python Libraries
+
+Popular libraries include:
+
+* NumPy
+* Pandas
+* Matplotlib
+* Scikit-learn
+* TensorFlow
+* PyTorch
+* Streamlit
+* LangChain
+
+## Python in Artificial Intelligence
+
+Python is the most popular language for AI development.
+
+Reasons:
+
+* Simple syntax
+* Large ecosystem
+* Excellent machine learning libraries
+* Strong community support
+
+Applications:
+
+* Chatbots
+* Recommendation Systems
+* Computer Vision
+* Natural Language Processing
+* Generative AI
+
+## LangChain Overview
+
+LangChain is a framework for building applications powered by Large Language Models (LLMs).
+
+Components:
+
+* Prompt Templates
+* Output Parsers
+* Chains
+* Agents
+* Memory
+* Retrievers
+
+Common Use Cases:
+
+* Chatbots
+* RAG Systems
+* AI Assistants
+* Document Question Answering
+
+## Retrieval-Augmented Generation (RAG)
+
+RAG combines a Large Language Model with external knowledge sources.
+
+Steps:
+
+1. Load documents
+2. Split documents into chunks
+3. Generate embeddings
+4. Store embeddings in a vector database
+5. Retrieve relevant chunks
+6. Generate answers using an LLM
+
+Benefits:
+
+* Reduces hallucinations
+* Uses private data
+* Provides more accurate answers
+
+## Summary
+
+Python is a versatile and beginner-friendly programming language. It is widely used in software development, data science, machine learning, and artificial intelligence. Modern AI frameworks such as LangChain and Retrieval-Augmented Generation systems are commonly built using Python because of its simplicity and extensive ecosystem.

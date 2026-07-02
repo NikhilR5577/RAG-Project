@@ -1,0 +1,73 @@
+RAG (Retrival-Augmented Generation) is a technique that combines a Large Language 
+Model (LLM) with an external knowledge source so the model can answer questions 
+using information that was not part of its training data.
+
+St1: User Uploads Study Material
+St2: Documents Loading : we also clean a Document 
+St3: Text Splitting(Chunking) : Documents too large for LLM context windows
+Chunks imporve retrival accuracy.
+St4: Embedding Generation : chunks->vector embeddings
+St5: Vector Database Storage
+St6: User Asks a Questions
+St7: Query Embedding: the question->embeddings
+St8: Similarity Search: vector database perfroms semantic similarity search
+St9: Retriver Components: retriver seclects the top k relevant chunks from the context.
+St10: LLM answers: Based on the context the LLM answers.
+
+RAG -> Document Loader
+    -> Text Splitter
+    -> Database
+    -> Retriver
+
+Text Splitter applications :-
+
+Better retrival in RAG, more accurate embeddings :- emdeddings works better when the
+texts represents one clear topic, in larger topic case multiple topics mix together.
+Fast processing.
+
+We are going to see 3 type of splitting: character, token and semantic/meaning
+
+1. Character based splitting: it divides large documents into smaller chunks based
+on the number of character without understanding words.
+
+2. Token Based splitting: divides the documents into chunks based on the number of
+tokens, not chracters
+we ause tiktokening for open ai modals
+
+3. Semantic/meaning :- divides based on the meaning and structure rather than 
+character or tokens.
+
+Splitting recursively :- if we got "", " ","/n", and "/n/n" then ee will divide it.
+Chunks may be of different size but will be in range and with meaning.
+
+Now we are working on the Vector Database and their retrival !!
+
+(i) we will create chunks and their embeddings further we will store these embeddings
+in vector database.
+(ii) we will check the similarity with the embeddings in the system.
+
+Retrivers :- takes a user query and returns the most relevant documents
+or chunks form a database.
+
+There are 2 types of retivers:-
+(i) By data source (Wikipedia, Arvix, PUbMed, etc)
+(ii) By retrival strategy(Similarity, MMR, Multiquery)
+
+(i) that fetch information from specific external sources or external sources instead 
+of your own vector store.
+
+(ii) based on similarity search :-
+Retrievers are not only used for basic similarity search strategies, also provide some 
+poweful search strategies.
+
+IN RAG :-
+There are mainly 3 core ret strategies which are as follows :-
+(i) Similarity Search (Most Common)
+(ii) MMR (Max Marginal Relevance)
+(iii) Multiquery Retrievers
+
+(i) we know about it !
+(ii) Balance Relevance and Diversity.
+Instead of returning the top-k most similar chunks, MMR tries to avoid duplicate information.
+(iii) One user query may not capture everything. Use an LLM to generate multiple versions of
+the query and retrieve documents for each.
